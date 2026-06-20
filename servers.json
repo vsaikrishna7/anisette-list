@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "My VPS Anisette",
+      "address": "http://129.159.20.225:6969"
+    }
+  ]
+}
